@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "490480210053",
+    "project_id": "moviesapp-ce81f",
+    "storage_bucket": "moviesapp-ce81f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:490480210053:android:0d1c8b912f043d4df9d9ec",
+        "android_client_info": {
+          "package_name": "com.example.firebase_auth_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2asjp30JiukcSBNCB7kCLX3CInxLHXRw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
